@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form action="response.html" method="get" class="card" novalidate>
+        <h1 class="title">Course Registration</h1>
+
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <div class="grid">
+            <label for="firstName">First name</label>
+            <input
+              id="firstName"
+              name="firstName"
+              type="text"
+              placeholder="Sriram"
+              required
+              maxlength="32"
+            />
+
+            <label for="surname">Surname</label>
+            <input
+              id="surname"
+              name="surname"
+              type="text"
+              placeholder="Dhanapuram"
+              required
+              maxlength="32"
+            />
+
+            <label for="mobile">Mobile number</label>
+            <input
+              id="mobile"
+              name="mobile"
+              type="tel"
+              placeholder="+91 93925 05326"
+              pattern="[0-9]{10,15}"
+              required
+            />
+
+            <label for="email">E‑mail</label>
+            <div class="input-with-icon">
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="example@gmail.com"
+                required
+              />
+              <span class="icon" aria-hidden>✓</span>
+            </div>
+
+            <label for="password">Password</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Min 8 characters"
+              minlength="8"
+              required
+            />
+
+            <label for="confirmPassword">Confirm password</label>
+            <input
+              id="confirmPassword"
+              name="confirmPassword"
+              type="password"
+              placeholder="Re-enter password"
+              minlength="8"
+              required
+            />
+
+            <label for="dob">Date of birth</label>
+            <input id="dob" name="dob" type="date" required />
+
+            <label for="age">Age</label>
+            <input
+              id="age"
+              name="age"
+              type="number"
+              min="18"
+              max="65"
+              placeholder="18"
+              required
+            />
+
+            <label>Gender</label>
+            <div class="radios">
+              <label
+                ><input type="radio" name="gender" value="Male" required />
+                Male</label
+              >
+              <label
+                ><input type="radio" name="gender" value="Female" />
+                Female</label
+              >
+              <label
+                ><input type="radio" name="gender" value="Others" />
+                Others</label
+              >
+            </div>
+
+            <label for="country">Country</label>
+            <select id="country" name="country">
+              <option value="India">India</option>
+              <option value="Russia">Russia</option>
+              <option value="USA">USA</option>
+              <option value="Australia">Australia</option>
+            </select>
+
+            <label for="resume">Upload resume</label>
+            <input id="resume" name="resume" type="file" />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Course Details</legend>
+          <div class="grid-2">
+            <label for="course">Select course</label>
+            <select id="course" name="course">
+              <option>Python Full Stack</option>
+              <option>Java Full Stack</option>
+              <option>AWS DevOps</option>
+            </select>
+
+            <label>Delivery mode</label>
+            <div class="radios">
+              <label
+                ><input type="radio" name="delivery" value="online" required />
+                Online</label
+              >
+              <label
+                ><input type="radio" name="delivery" value="offline" />
+                Offline</label
+              >
+            </div>
+
+            <label for="institute">Institute</label>
+            <input
+              id="institute"
+              name="institute"
+              type="text"
+              value="TAP ACADEMY"
+              readonly
+            />
+
+            <label for="comments">Comments</label>
+            <textarea
+              id="comments"
+              name="comments"
+              rows="3"
+              placeholder="Any notes..."
+            ></textarea>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button type="reset" class="btn btn-secondary">Clear</button>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
